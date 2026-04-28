@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "titulo": "Introducao ao App Router no Next.js",
+    "descricao": "Entenda os conceitos essenciais do App Router para criar rotas modernas e escalaveis.",
+    "autor": "Bruno Costa",
+    "dataPublicacao": "2026-04-20",
+    "conteudo": "O App Router permite organizar a aplicacao por segmentos de rota, layouts e componentes de servidor. Com ele, conseguimos fazer data fetching no servidor e aplicar SEO dinamico de forma simples."
+  },
+  {
+    "id": "2",
+    "titulo": "Server Components na pratica",
+    "descricao": "Aprenda quando usar Server Components e como isso melhora performance.",
+    "autor": "Bruno Costa",
+    "dataPublicacao": "2026-04-22",
+    "conteudo": "Server Components sao renderizados no servidor por padrao e reduzem JavaScript enviado ao cliente. Isso melhora tempo de carregamento e experiencia de usuario."
+  },
+  {
+    "id": "3",
+    "titulo": "SEO dinamico com generateMetadata",
+    "descricao": "Configure title e description dinamicamente para cada pagina de artigo.",
+    "autor": "Bruno Costa",
+    "dataPublicacao": "2026-04-25",
+    "conteudo": "Com a funcao generateMetadata, podemos criar metadados por rota dinamica. Assim, cada artigo tem um title e description especificos, melhorando indexacao nos buscadores."
+  }
+]

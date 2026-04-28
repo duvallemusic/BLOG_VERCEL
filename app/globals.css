@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fb;
+  color: #111827;
+}
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 2rem 1rem 4rem;
+}
+
+.lista-artigos {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.card-artigo {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  border: 1px solid #dbe3f1;
+}
+
+.card-artigo h2 {
+  margin-top: 0;
+}
+
+.card-artigo a {
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+.card-artigo a:hover {
+  text-decoration: underline;
+}
+
+.meta-artigo {
+  color: #4b5563;
+  margin-bottom: 1rem;
+}
